@@ -27,6 +27,7 @@ I enjoy creating small tools and experimenting with HTML, CSS, and JavaScript.
 ![ChatGPT](https://img.shields.io/badge/Powered_by-ChatGPT-10a37f?style=flat&logo=openai&logoColor=white)
 ![AI Projects](https://img.shields.io/badge/AI-Projects-blueviolet?style=flat)
 ![Learning with Gemini](https://img.shields.io/badge/Learning_with-Gemini-34A853?style=flat&logo=google&logoColor=white)
+![Coding with Claude](https://img.shields.io/badge/Coding_with-Claude-D97757?style=flat&logo=claude&logoColor=white)
 
 ---
 
